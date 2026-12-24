@@ -83,3 +83,6 @@ powershell -ExecutionPolicy Bypass -File .\FolderCompare.ps1
 - A renamed or moved file appears as `Only in Folder 1` and `Only in Folder 2`.
 - Reports from earlier runs are compared like any other file if they are inside a compared folder.
 - Large files take time to hash.
+
+## Feedback
+Free and open source. If you make a change or improvement, I'd love to hear about it: please open an issue or pull request.
